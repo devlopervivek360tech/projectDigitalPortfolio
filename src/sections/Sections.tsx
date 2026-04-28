@@ -5,7 +5,7 @@ import {
   FileText, Mail, Zap, Shield, Globe, 
   ExternalLink
 } from 'lucide-react';
-import { FaGithub, FaLinkedin, FaExternalLinkAlt } from 'react-icons/fa';
+import { FaGithub } from 'react-icons/fa';
 
 import { Section } from '../components/Section';
 import { portfolioData } from '../data/portfolioData';
@@ -168,7 +168,7 @@ export const ProjectPresentation: React.FC = () => (
           <p className="text-white/80 mb-8 max-w-xs">Download or view the complete slide deck for detailed project insights.</p>
           <a href="#" className="glass px-8 py-3 rounded-full font-bold hover:bg-white hover:text-primary-600 transition-all flex items-center space-x-2">
             <span>View PPT</span>
-            <FaExternalLinkAlt size={16} />
+            <ExternalLink size={16} />
           </a>
         </div>
       </div>
