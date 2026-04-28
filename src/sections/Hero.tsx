@@ -83,7 +83,11 @@ export const Hero: React.FC = () => {
             transition={{ duration: 0.8, delay: 0.6 }}
             className="flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-6"
           >
-            <a href={hero.ctas[0].link} className="btn-primary group flex items-center space-x-2 w-full sm:w-auto justify-center">
+            <a 
+              href={hero.ctas[0].link} 
+              download="Krushna_Rectenna_final.pdf"
+              className="btn-primary group flex items-center space-x-2 w-full sm:w-auto justify-center"
+            >
               <span>{hero.ctas[0].text}</span>
               <ArrowRight size={18} className="transition-transform group-hover:translate-x-1" />
             </a>
@@ -107,7 +111,7 @@ export const Hero: React.FC = () => {
               className="absolute inset-0 glass rounded-3xl overflow-hidden shadow-2xl border-white/40"
             >
               <img 
-                src="https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?q=80&w=2340&auto=format&fit=crop" 
+                src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2340&auto=format&fit=crop" 
                 alt="Antenna Technology" 
                 className="w-full h-full object-cover opacity-90"
               />

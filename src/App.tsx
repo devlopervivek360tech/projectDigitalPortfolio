@@ -7,6 +7,7 @@ import {
   Methodology, 
   ProjectPresentation, 
   Outcomes, 
+  Achievements,
   FutureScope, 
   Team, 
   SEOSuccess, 
@@ -21,10 +22,10 @@ function App() {
     <HelmetProvider>
       <div className="relative min-h-screen">
         <Helmet>
-          <title>Krushnakant Raut | Antenna Systems Portfolio</title>
-          <meta name="description" content="Research on Smart Antenna Systems for Next-Gen Digital Business Infrastructure by Krushnakant Raut." />
-          <meta property="og:title" content="Krushnakant Raut - Antenna Systems Research" />
-          <meta property="og:description" content="Strategic innovation and technical design of advanced antenna arrays." />
+          <title>Krushnakant Raut | Rectenna for Energy Harvesting</title>
+          <meta name="description" content="Research on Pentagonal Swastika-Shaped Dual-Band Antennas for RF Energy Harvesting by Krushnakant Raut." />
+          <meta property="og:title" content="Krushnakant Raut - RF Energy Harvesting Research" />
+          <meta property="og:description" content="Strategic innovation in self-powered IoT and Dual-Band Rectenna systems." />
           <meta name="twitter:card" content="summary_large_image" />
         </Helmet>
         
@@ -38,6 +39,7 @@ function App() {
         <Methodology />
         <ProjectPresentation />
         <Outcomes />
+        <Achievements />
         <FutureScope />
         <Team />
         <SEOSuccess />

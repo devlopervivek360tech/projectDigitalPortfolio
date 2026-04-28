@@ -5,12 +5,21 @@ import { cn } from '../utils';
 
 const navLinks = [
   { name: 'Introduction', href: '#intro' },
-  { name: 'Problem', href: '#problem' },
-  { name: 'Objectives', href: '#objectives' },
+  { name: 'Problem Statement', href: '#problem' },
+  { name: 'Research Objectives', href: '#objectives' },
   { name: 'Methodology', href: '#methodology' },
   { name: 'Presentation', href: '#presentation' },
+  { name: 'Technical Outcomes', href: '#outcomes' },
+  { name: 'Achievements', href: '#achievements' },
+  { name: 'Future Scope', href: '#future' },
+  { name: 'Research Team', href: '#team' },
+];
+
+const desktopLinks = [
+  { name: 'Overview', href: '#intro' },
+  { name: 'Research', href: '#problem' },
   { name: 'Outcomes', href: '#outcomes' },
-  { name: 'Future', href: '#future' },
+  { name: 'Awards', href: '#achievements' },
   { name: 'Team', href: '#team' },
 ];
 
@@ -47,27 +56,28 @@ export const Navbar: React.FC = () => {
           <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary-600 to-secondary-600 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-primary-500/20">
             K
           </div>
-          <span className="font-display font-bold text-xl tracking-tight hidden sm:block">
+          <span className="font-display font-bold text-xl tracking-tight hidden sm:block lg:hidden xl:block">
             Krushnakant.<span className="text-primary-600">Raut</span>
           </span>
         </a>
 
         {/* Desktop Links */}
-        <div className="hidden lg:flex items-center space-x-8">
-          {navLinks.map((link) => (
+        <div className="hidden lg:flex items-center space-x-6 xl:space-x-10 ml-8">
+          {desktopLinks.map((link) => (
             <a 
               key={link.name} 
               href={link.href}
-              className="text-sm font-medium text-slate-600 hover:text-primary-600 transition-colors"
+              className="text-xs xl:text-sm font-semibold text-slate-500 hover:text-primary-600 transition-colors uppercase tracking-wider"
             >
               {link.name}
             </a>
           ))}
           <a 
-            href="#contact" 
-            className="btn-primary py-2 px-6 text-sm"
+            href="/Krushna_Rectenna_final.pdf" 
+            download="Krushna_Rectenna_final.pdf"
+            className="btn-primary py-2 px-5 xl:px-8 text-xs xl:text-sm whitespace-nowrap"
           >
-            Final Submission
+            Download Report
           </a>
         </div>
 
@@ -98,11 +108,12 @@ export const Navbar: React.FC = () => {
             </a>
           ))}
           <a 
-            href="#contact" 
+            href="/Krushna_Rectenna_final.pdf" 
+            download="Krushna_Rectenna_final.pdf"
             className="btn-primary w-full text-center"
             onClick={() => setIsOpen(false)}
           >
-            Final Submission
+            Download Report
           </a>
         </motion.div>
       )}

@@ -190,7 +190,7 @@ export const ProjectPresentation: React.FC = () => (
 );
 
 export const Outcomes: React.FC = () => (
-  <Section id="outcomes" title="Key Achievements" subtitle="Outcomes" className="bg-slate-900 text-white">
+  <Section id="outcomes" title="Technical Outcomes" subtitle="Metrics" className="bg-slate-900 text-white">
     <div className="grid md:grid-cols-3 gap-12">
       {portfolioData.outcomes.map((item, i) => (
         <motion.div
@@ -208,6 +208,35 @@ export const Outcomes: React.FC = () => (
           <p className="text-slate-400 leading-relaxed">{item.description}</p>
         </motion.div>
       ))}
+    </div>
+  </Section>
+);
+
+export const Achievements: React.FC = () => (
+  <Section id="achievements" title="Recognition & Awards" subtitle="Achievements">
+    <div className="max-w-4xl mx-auto">
+       {portfolioData.achievements.map((ach, i) => (
+         <div key={i} className="premium-card flex flex-col md:flex-row items-center gap-12 border-none bg-slate-50">
+            <div className="flex-1 space-y-6">
+              <div className="inline-block px-4 py-1 rounded-full bg-primary-100 text-primary-700 text-xs font-bold uppercase tracking-wider">
+                {ach.org}
+              </div>
+              <h3 className="text-3xl font-bold mb-4">{ach.title}</h3>
+              <p className="text-slate-600 text-lg leading-relaxed">{ach.description}</p>
+              <div className="text-slate-400 font-medium">{ach.date}</div>
+            </div>
+            <div className="w-full md:w-80 aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl relative group">
+               <img 
+                 src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?q=80&w=2340&auto=format&fit=crop" 
+                 alt="Certificate" 
+                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
+               />
+               <div className="absolute inset-0 bg-slate-900/20 backdrop-blur-[2px] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                  <span className="glass px-6 py-2 rounded-full text-white font-bold">In-App View</span>
+               </div>
+            </div>
+         </div>
+       ))}
     </div>
   </Section>
 );
@@ -246,21 +275,16 @@ export const FutureScope: React.FC = () => (
 
 export const Team: React.FC = () => (
   <Section id="team" title="Expert Perspective" subtitle="Our Team">
-    <div className="grid md:grid-cols-3 gap-8">
+    <div className="flex flex-wrap justify-center gap-8">
       {portfolioData.team.map((member, i) => (
-        <div key={i} className="premium-card group hover:border-primary-200">
+        <div key={i} className="premium-card group hover:border-primary-200 max-w-sm w-full">
            <div className="mb-6 relative w-24 h-24">
               <img src={member.image} alt={member.name} className="w-full h-full rounded-2xl object-cover" />
               <div className="absolute -inset-2 bg-primary-600/10 rounded-3xl -z-10 group-hover:rotate-6 transition-transform" />
            </div>
            <h3 className="text-2xl font-bold mb-1">{member.name}</h3>
            <p className="text-primary-600 font-medium mb-4">{member.role}</p>
-           <p className="text-slate-600 text-sm mb-6 pb-6 border-b border-slate-100">{member.contribution}</p>
-           <div className="flex space-x-4">
-              <FaLinkedin size={20} className="text-slate-400 hover:text-primary-600 cursor-pointer transition-colors" />
-              <FaGithub size={20} className="text-slate-400 hover:text-slate-900 cursor-pointer transition-colors" />
-              <Mail size={20} className="text-slate-400 hover:text-accent-600 cursor-pointer transition-colors" />
-           </div>
+           <p className="text-slate-600 text-sm">{member.contribution}</p>
         </div>
       ))}
     </div>
